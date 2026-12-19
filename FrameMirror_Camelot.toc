@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Frame Mirror
+## Notes: Move your player or target frame in Edit Mode and the other one follows on the opposite side of the screen.
+## Author: Marris
+## Version: @project-version@
+## IconTexture: Interface\AddOns\FrameMirror\Media\icon
+## SavedVariables: FrameMirrorDB
+
+FrameMirror.lua

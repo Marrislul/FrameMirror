@@ -1,0 +1,5 @@
+package-as: FrameMirror
+manual-changelog: CHANGELOG.txt
+
+ignore:
+  - Promo

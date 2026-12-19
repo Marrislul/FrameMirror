@@ -1,0 +1,3 @@
+0.0.1
+
+- First version: move your player or target frame in Edit Mode and the other one follows on the opposite side.
